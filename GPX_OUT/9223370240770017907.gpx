@@ -1,0 +1,992 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="gpx.py -- https://github.com/tkrajina/gpxpy">
+  <trk>
+    <name>gpx from keep</name>
+    <type>Run</type>
+    <trkseg>
+      <trkpt lat="38.833208588782114" lon="121.50742961692916">
+        <ele>3.2719917442886928</ele>
+        <time>2026-12-01T00:11:40Z</time>
+      </trkpt>
+      <trkpt lat="38.83321597375128" lon="121.5072922938798">
+        <ele>3.920512449927628</ele>
+        <time>2026-12-01T00:11:48Z</time>
+      </trkpt>
+      <trkpt lat="38.83309994108678" lon="121.50696233290502">
+        <ele>3.0040112445130944</ele>
+        <time>2026-12-01T00:11:59Z</time>
+      </trkpt>
+      <trkpt lat="38.833031452243205" lon="121.506784732351">
+        <ele>3.045422736555338</ele>
+        <time>2026-12-01T00:12:05Z</time>
+      </trkpt>
+      <trkpt lat="38.83278592237554" lon="121.50655425747836">
+        <ele>2.326308324933052</ele>
+        <time>2026-12-01T00:12:17Z</time>
+      </trkpt>
+      <trkpt lat="38.83264366518454" lon="121.5065068691094">
+        <ele>2.2874351805076003</ele>
+        <time>2026-12-01T00:12:23Z</time>
+      </trkpt>
+      <trkpt lat="38.83256727764923" lon="121.50649974515646">
+        <ele>2.4786828821524978</ele>
+        <time>2026-12-01T00:12:26Z</time>
+      </trkpt>
+      <trkpt lat="38.832365046516415" lon="121.50643173048209">
+        <ele>2.064193748869002</ele>
+        <time>2026-12-01T00:12:35Z</time>
+      </trkpt>
+      <trkpt lat="38.83222313176291" lon="121.5063550212901">
+        <ele>3.4064187174662948</ele>
+        <time>2026-12-01T00:12:41Z</time>
+      </trkpt>
+      <trkpt lat="38.83212867654918" lon="121.50622657242351">
+        <ele>2.640984338708222</ele>
+        <time>2026-12-01T00:12:47Z</time>
+      </trkpt>
+      <trkpt lat="38.832100573426516" lon="121.50614437609794">
+        <ele>2.999611333012581</ele>
+        <time>2026-12-01T00:12:50Z</time>
+      </trkpt>
+      <trkpt lat="38.831994944763785" lon="121.50603120276512">
+        <ele>2.8130101626738906</ele>
+        <time>2026-12-01T00:12:56Z</time>
+      </trkpt>
+      <trkpt lat="38.83191522138353" lon="121.50576951799073">
+        <ele>2.717929143458605</ele>
+        <time>2026-12-01T00:13:05Z</time>
+      </trkpt>
+      <trkpt lat="38.83172748299993" lon="121.50550446716038">
+        <ele>3.3975532334297895</ele>
+        <time>2026-12-01T00:13:17Z</time>
+      </trkpt>
+      <trkpt lat="38.83161221637691" lon="121.50540579589882">
+        <ele>3.159262305125594</ele>
+        <time>2026-12-01T00:13:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>127</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8314859029924" lon="121.50533587495835">
+        <ele>2.7901897821575403</ele>
+        <time>2026-12-01T00:13:29Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>127</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83134534702078" lon="121.50529238515011">
+        <ele>3.0246533937752247</ele>
+        <time>2026-12-01T00:13:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>127</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.831204401577416" lon="121.50529062938247">
+        <ele>2.6045694379135966</ele>
+        <time>2026-12-01T00:13:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>127</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8310347076157" lon="121.50535004435717">
+        <ele>2.7708184104412794</ele>
+        <time>2026-12-01T00:13:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>122</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.830850427346014" lon="121.50528045440937">
+        <ele>1.8437087340280414</ele>
+        <time>2026-12-01T00:13:57Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>126</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83058122005626" lon="121.50503962006758">
+        <ele>2.079348391853273</ele>
+        <time>2026-12-01T00:14:15Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>130</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83031610576337" lon="121.50486662054927">
+        <ele>2.54971562884748</ele>
+        <time>2026-12-01T00:14:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>129</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83003654514102" lon="121.50473670774355">
+        <ele>2.2667590733617544</ele>
+        <time>2026-12-01T00:14:39Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>129</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.829864212148316" lon="121.50457162073833">
+        <ele>2.021331585943699</ele>
+        <time>2026-12-01T00:14:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>129</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.829661974129884" lon="121.50431305273335">
+        <ele>3.275966047309339</ele>
+        <time>2026-12-01T00:15:00Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>130</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82941653952165" lon="121.50413215416525">
+        <ele>2.0704484255984426</ele>
+        <time>2026-12-01T00:15:12Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>129</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.829219591376976" lon="121.50404253961506">
+        <ele>1.7477541789412498</ele>
+        <time>2026-12-01T00:15:21Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>127</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.829069759191924" lon="121.50401433013845">
+        <ele>2.063969362527132</ele>
+        <time>2026-12-01T00:15:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>129</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82886112948519" lon="121.50405390160267">
+        <ele>1.9289194801822305</ele>
+        <time>2026-12-01T00:15:36Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>128</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82880450657112" lon="121.50400025563201">
+        <ele>2.4158004084602</ele>
+        <time>2026-12-01T00:15:39Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>129</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82858029196818" lon="121.50406906406135">
+        <ele>2.0706430999562144</ele>
+        <time>2026-12-01T00:15:48Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>130</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82837140319823" lon="121.50407532254403">
+        <ele>1.654057901352644</ele>
+        <time>2026-12-01T00:15:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>132</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8281903277427" lon="121.50401510702315">
+        <ele>2.604567561298609</ele>
+        <time>2026-12-01T00:16:03Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>132</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82810508307174" lon="121.50394961461427">
+        <ele>1.8797803735360503</ele>
+        <time>2026-12-01T00:16:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>133</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8279286745117" lon="121.50365334741295">
+        <ele>2.432085217908025</ele>
+        <time>2026-12-01T00:16:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>135</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82789129643052" lon="121.50357310437353">
+        <ele>1.5906655294820666</ele>
+        <time>2026-12-01T00:16:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>135</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8278572793247" lon="121.50338293397746">
+        <ele>1.5994709366932511</ele>
+        <time>2026-12-01T00:16:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>134</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.827759024270634" lon="121.50321626840406">
+        <ele>2.323738146573305</ele>
+        <time>2026-12-01T00:16:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>133</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82757796360799" lon="121.50304360197288">
+        <ele>2.974403808824718</ele>
+        <time>2026-12-01T00:16:43Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>136</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82726435497442" lon="121.50298968922849">
+        <ele>2.4129486866295338</ele>
+        <time>2026-12-01T00:16:55Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82719492320185" lon="121.50301297793536">
+        <ele>2.0011867051944137</ele>
+        <time>2026-12-01T00:16:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>137</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.827119100406286" lon="121.5030116589338">
+        <ele>2.2853197269141674</ele>
+        <time>2026-12-01T00:17:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82699366417605" lon="121.50310270406412">
+        <ele>2.6918809097260237</ele>
+        <time>2026-12-01T00:17:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82688695792273" lon="121.5032242963261">
+        <ele>3.998159780167043</ele>
+        <time>2026-12-01T00:17:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>137</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82682211010261" lon="121.50326272557137">
+        <ele>3.3288553059101105</ele>
+        <time>2026-12-01T00:17:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>137</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8266726195696" lon="121.50347870925415">
+        <ele>2.9766848692670465</ele>
+        <time>2026-12-01T00:17:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82665644845587" lon="121.50356130610454">
+        <ele>2.80638812109828</ele>
+        <time>2026-12-01T00:17:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82661719319454" lon="121.50364344704774">
+        <ele>2.8475865414366126</ele>
+        <time>2026-12-01T00:17:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82661107197361" lon="121.50371964637839">
+        <ele>1.774985316209495</ele>
+        <time>2026-12-01T00:17:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82657388895113" lon="121.503801396795">
+        <ele>1.295014807023108</ele>
+        <time>2026-12-01T00:17:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8265591583068" lon="121.50409707302968">
+        <ele>2.8611032608896494</ele>
+        <time>2026-12-01T00:17:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.826529555324626" lon="121.50428612054499">
+        <ele>2.7973206294700503</ele>
+        <time>2026-12-01T00:17:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82644780526416" lon="121.50449984189564">
+        <ele>2.1935221310704947</ele>
+        <time>2026-12-01T00:17:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82642618127287" lon="121.50459921013784">
+        <ele>2.2447188878431916</ele>
+        <time>2026-12-01T00:18:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82630223255153" lon="121.50484721031933">
+        <ele>1.104355332441628</ele>
+        <time>2026-12-01T00:18:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.826237739776474" lon="121.50491279685608">
+        <ele>2.2117620073258877</ele>
+        <time>2026-12-01T00:18:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.826102403381164" lon="121.50484203229043">
+        <ele>2.1050897296518087</ele>
+        <time>2026-12-01T00:18:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82581880397491" lon="121.50493065274765">
+        <ele>2.748666445724666</ele>
+        <time>2026-12-01T00:18:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>135</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.825623098514924" lon="121.50496258180185">
+        <ele>2.6540712285786867</ele>
+        <time>2026-12-01T00:18:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>143</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82555180500475" lon="121.50495385767383">
+        <ele>2.480321510694921</ele>
+        <time>2026-12-01T00:18:44Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>143</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82548997017345" lon="121.50491787593103">
+        <ele>3.227069564163685</ele>
+        <time>2026-12-01T00:18:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>140</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8254412499271" lon="121.5048629242777">
+        <ele>2.7370164338499308</ele>
+        <time>2026-12-01T00:18:50Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>140</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82530757029242" lon="121.50484859143207">
+        <ele>3.3001998104155064</ele>
+        <time>2026-12-01T00:18:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>145</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8252623847303" lon="121.50480113546897">
+        <ele>3.6268876930698752</ele>
+        <time>2026-12-01T00:18:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>145</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82533867148975" lon="121.5047429221914">
+        <ele>4.236164478585124</ele>
+        <time>2026-12-01T00:19:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>145</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82559654411939" lon="121.50485544074567">
+        <ele>4.122500075958669</ele>
+        <time>2026-12-01T00:19:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>144</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82588020408672" lon="121.50487933653325">
+        <ele>3.8515880089253187</ele>
+        <time>2026-12-01T00:19:26Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>143</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.826164368724584" lon="121.5048855112926">
+        <ele>2.878145436756313</ele>
+        <time>2026-12-01T00:19:38Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82624001000095" lon="121.50486745680817">
+        <ele>2.5058325175195932</ele>
+        <time>2026-12-01T00:19:41Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8263090754841" lon="121.50482136728525">
+        <ele>2.7715406278148293</ele>
+        <time>2026-12-01T00:19:44Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82637756150185" lon="121.50480261730041">
+        <ele>2.8091677827760577</ele>
+        <time>2026-12-01T00:19:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82652751413181" lon="121.50448779523444">
+        <ele>2.2536004157736897</ele>
+        <time>2026-12-01T00:19:59Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82657273597687" lon="121.50417073582783">
+        <ele>2.7136581568047404</ele>
+        <time>2026-12-01T00:20:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82656521625679" lon="121.50393586380576">
+        <ele>2.9146836875006557</ele>
+        <time>2026-12-01T00:20:18Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>140</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82663939336451" lon="121.50356302740272">
+        <ele>3.6961567979305983</ele>
+        <time>2026-12-01T00:20:31Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>140</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82679898912167" lon="121.50338331907301">
+        <ele>2.700486520305276</ele>
+        <time>2026-12-01T00:20:40Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>139</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.826918099863015" lon="121.50327898106025">
+        <ele>2.3911477411165833</ele>
+        <time>2026-12-01T00:20:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>136</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82701633581518" lon="121.5031271170579">
+        <ele>2.905864119529724</ele>
+        <time>2026-12-01T00:20:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>138</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82715005583846" lon="121.5030335129785">
+        <ele>2.3037611674517393</ele>
+        <time>2026-12-01T00:20:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>142</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82736912357501" lon="121.50300391083603">
+        <ele>3.3741366043686867</ele>
+        <time>2026-12-01T00:21:07Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>144</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.827530718601665" lon="121.50304367166278">
+        <ele>2.8736362466588616</ele>
+        <time>2026-12-01T00:21:13Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>145</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.827607134484346" lon="121.50304462202689">
+        <ele>3.3145444709807634</ele>
+        <time>2026-12-01T00:21:16Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>145</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8276955469879" lon="121.50320318103752">
+        <ele>2.504285474307835</ele>
+        <time>2026-12-01T00:21:22Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>146</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82776683232356" lon="121.50323229017923">
+        <ele>1.978203158825636</ele>
+        <time>2026-12-01T00:21:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>146</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82782986061185" lon="121.50329860844575">
+        <ele>2.409030983224511</ele>
+        <time>2026-12-01T00:21:28Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>145</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82789173506857" lon="121.50358377564291">
+        <ele>3.779949653893709</ele>
+        <time>2026-12-01T00:21:37Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>143</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.827957915594304" lon="121.50376271152535">
+        <ele>3.0452003786340356</ele>
+        <time>2026-12-01T00:21:43Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>146</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.828181003244104" lon="121.50402191061885">
+        <ele>2.1430512564256787</ele>
+        <time>2026-12-01T00:21:55Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>146</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82838049796759" lon="121.50409516387559">
+        <ele>2.936775617301464</ele>
+        <time>2026-12-01T00:22:04Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>146</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.828558887178964" lon="121.50409029410218">
+        <ele>2.77348486892879</ele>
+        <time>2026-12-01T00:22:11Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>147</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82885363309306" lon="121.50401467867157">
+        <ele>3.6217403011396527</ele>
+        <time>2026-12-01T00:22:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>149</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82894736552431" lon="121.50404128101056">
+        <ele>2.948582080192864</ele>
+        <time>2026-12-01T00:22:27Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>150</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.829126444233005" lon="121.50403900010593">
+        <ele>3.1000849958509207</ele>
+        <time>2026-12-01T00:22:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>150</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82943373820554" lon="121.50415155085506">
+        <ele>3.281591083854437</ele>
+        <time>2026-12-01T00:22:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>151</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82951016061372" lon="121.50418646403274">
+        <ele>3.11556626111269</ele>
+        <time>2026-12-01T00:22:49Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>151</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.82975701183924" lon="121.5044269825848">
+        <ele>2.2564682541415095</ele>
+        <time>2026-12-01T00:23:01Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>153</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.829915953793254" lon="121.50465171079844">
+        <ele>1.9265794735401869</ele>
+        <time>2026-12-01T00:23:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>153</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.830132827638444" lon="121.50480130089731">
+        <ele>1.744689761660993</ele>
+        <time>2026-12-01T00:23:19Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>155</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83028417732534" lon="121.50486201257719">
+        <ele>3.22369827888906</ele>
+        <time>2026-12-01T00:23:25Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>156</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8305036274765" lon="121.50499270701565">
+        <ele>2.6542116878554225</ele>
+        <time>2026-12-01T00:23:34Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>159</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83076490330677" lon="121.50525720031476">
+        <ele>2.815804123878479</ele>
+        <time>2026-12-01T00:23:46Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>159</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8309219294638" lon="121.50533279007274">
+        <ele>2.2196657797321677</ele>
+        <time>2026-12-01T00:23:52Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>157</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83107747364876" lon="121.50533374882245">
+        <ele>3.03717818018049</ele>
+        <time>2026-12-01T00:23:58Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>158</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.831395114266144" lon="121.505313501774">
+        <ele>2.990306827239692</ele>
+        <time>2026-12-01T00:24:10Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>160</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83163971402456" lon="121.50543514767138">
+        <ele>3.0127600096166134</ele>
+        <time>2026-12-01T00:24:20Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>160</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83189053722033" lon="121.50569862159551">
+        <ele>2.806945750489831</ele>
+        <time>2026-12-01T00:24:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>160</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.831937728833694" lon="121.50579380206437">
+        <ele>3.7161782355979085</ele>
+        <time>2026-12-01T00:24:35Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>160</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.832048708987074" lon="121.50616935792134">
+        <ele>2.896120901219547</ele>
+        <time>2026-12-01T00:24:47Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>158</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.8320954233637" lon="121.50626482737792">
+        <ele>2.7811023462563753</ele>
+        <time>2026-12-01T00:24:50Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>158</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.832151187023754" lon="121.50633748380402">
+        <ele>2.9397885324433446</ele>
+        <time>2026-12-01T00:24:53Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>157</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83236249704101" lon="121.50649584252203">
+        <ele>2.470775549300015</ele>
+        <time>2026-12-01T00:25:02Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>156</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.832672654935855" lon="121.5065611116897">
+        <ele>2.898130643181503</ele>
+        <time>2026-12-01T00:25:14Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>156</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83289896842301" lon="121.50667500884694">
+        <ele>2.2187075838446617</ele>
+        <time>2026-12-01T00:25:23Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>159</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.833071806868155" lon="121.50688517705089">
+        <ele>2.6196084609255195</ele>
+        <time>2026-12-01T00:25:32Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>161</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83316506855369" lon="121.5070473448449">
+        <ele>3.10760944057256</ele>
+        <time>2026-12-01T00:25:38Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>161</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.833218755301864" lon="121.50740503802879">
+        <ele>3.329154809936881</ele>
+        <time>2026-12-01T00:25:53Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>161</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="38.83321861879048" lon="121.50744375296563">
+        <ele>3.8153930539265275</ele>
+        <time>2026-12-01T00:25:56Z</time>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:hr>161</gpxtpx:hr>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
